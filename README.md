@@ -1,4 +1,4 @@
-\# Small Office Network
+﻿# Small Office Network
 
 
 
@@ -6,23 +6,23 @@ Laboratorio de redes empresariales pequeñas en Cisco Packet Tracer, con segment
 
 
 
-\## Topología
+## Topología
 
 
 
-!\[Topología de red](screenshots/topology.png)
+![Topología de red](screenshots/topology.png)
 
 
 
-\- Router Cisco 1941
+- Router Cisco 1941
 
-\- Switch Cisco 2960-24TT
+- Switch Cisco 2960-24TT
 
-\- Tres estaciones de trabajo
+- Tres estaciones de trabajo
 
 
 
-\## Direccionamiento IP
+## Direccionamiento IP
 
 
 
@@ -38,31 +38,31 @@ Laboratorio de redes empresariales pequeñas en Cisco Packet Tracer, con segment
 
 
 
-\## Implementación
+## Implementación
 
 
 
-\- Puertos access asignados a las tres VLAN.
+- Puertos access asignados a las tres VLAN.
 
-\- Enlace trunk con encapsulación IEEE 802.1Q.
+- Enlace trunk con encapsulación IEEE 802.1Q.
 
-\- Subinterfaces del router para comunicación inter-VLAN.
+- Subinterfaces del router para comunicación inter-VLAN.
 
-\- Direccionamiento IPv4 estático.
+- Direccionamiento IPv4 estático.
 
-\- Validación y diagnóstico mediante ping e ipconfig.
-
-
-
-\## Cómo ejecutar el laboratorio
+- Validación y diagnóstico mediante ping e ipconfig.
 
 
 
-1\. Descargar \[network-topology.pkt](topology/network-topology.pkt).
+## Cómo ejecutar el laboratorio
 
-2\. Abrirlo con Cisco Packet Tracer 8.2.1 o una versión compatible.
 
-3\. Desde PC0, abrir Desktop > Command Prompt y ejecutar:
+
+1. Descargar [network-topology.pkt](topology/network-topology.pkt).
+
+2. Abrirlo con Cisco Packet Tracer 8.2.1 o una versión compatible.
+
+3. Desde PC0, abrir Desktop > Command Prompt y ejecutar:
 
 
 
@@ -82,17 +82,17 @@ La validación final obtuvo cuatro respuestas de cuatro en cada destino.
 
 
 
-\## Configuraciones
+## Configuraciones
 
 
 
-\- \[Router](configs/router-config.txt)
+- [Router](configs/router-config.txt)
 
-\- \[Switch](configs/switch-config.txt)
+- [Switch](configs/switch-config.txt)
 
 
 
-\## Diagnóstico de conectividad
+## Diagnóstico de conectividad
 
 
 
@@ -100,9 +100,10 @@ En una copia del laboratorio se introdujo una puerta de enlace incorrecta en PC0
 
 
 
-\## English summary
+## English summary
 
 
 
 A small office network built in Cisco Packet Tracer using three VLANs, 802.1Q trunking and router-on-a-stick. The project demonstrates network segmentation, inter-VLAN routing, connectivity testing and troubleshooting an incorrect default gateway.
+
 
