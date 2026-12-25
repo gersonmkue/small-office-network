@@ -27,13 +27,9 @@ Laboratorio de redes empresariales pequeñas en Cisco Packet Tracer, con segment
 
 
 | VLAN | Departamento | Red | Gateway |
-
 |---|---|---|---|
-
 | 10 | Administración | 192.168.10.0/24 | 192.168.10.1 |
-
 | 20 | Ventas | 192.168.20.0/24 | 192.168.20.1 |
-
 | 30 | Soporte | 192.168.30.0/24 | 192.168.30.1 |
 
 
